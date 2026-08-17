@@ -1,0 +1,18 @@
+{
+  "name": "Alba di Pula",
+  "short_name": "Alba di Pula",
+  "description": "Guida digitale per gli ospiti di Alba di Pula.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffaf3",
+  "theme_color": "#1d4f73",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

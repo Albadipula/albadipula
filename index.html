@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1d4f73">
+  <meta name="description" content="Guida digitale per gli ospiti di Alba di Pula.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>Alba di Pula</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn" aria-label="Apri menu">☰</button>
+      <div class="brand">
+        <div class="brand-script">Alba di Pula</div>
+        <div class="brand-sub">APPARTAMENTO</div>
+      </div>
+      <button class="icon-btn" id="installBtn" aria-label="Installa app" hidden>＋</button>
+    </header>
+
+    <aside class="drawer" id="drawer" aria-hidden="true">
+      <div class="drawer-head">
+        <div>
+          <div class="brand-script small">Alba di Pula</div>
+          <div class="brand-sub">GUIDA OSPITI</div>
+        </div>
+        <button class="icon-btn" id="closeMenu" aria-label="Chiudi menu">×</button>
+      </div>
+      <nav id="sideNav"></nav>
+    </aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+
+    <main id="app" class="content"></main>
+
+    <nav class="bottom-nav" id="bottomNav">
+      <button data-route="home">⌂<span>Home</span></button>
+      <button data-route="casa">⌂<span>Casa</span></button>
+      <button data-route="pula">⌖<span>Scopri Pula</span></button>
+      <button data-route="contatti">☎<span>Contatti</span></button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

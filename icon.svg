@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="110" fill="#1d4f73"/>
+<circle cx="365" cy="135" r="58" fill="#f2b45f"/>
+<path d="M70 330c70-95 160-145 260-150 48-2 90 8 112 20v155H70z" fill="#eaf4f8"/>
+<path d="M0 390c105-42 200-45 310-15 76 20 137 22 202 8v129H0z" fill="#6c9b78"/>
+<path d="M104 356h220v80H104z" fill="#fffaf3"/>
+<path d="M82 356l132-102 132 102H82z" fill="#fffaf3"/>
+<path d="M202 381h32v55h-32z" fill="#1d4f73"/>
+<text x="256" y="486" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="43" fill="#fffaf3">Alba</text>
+</svg>
