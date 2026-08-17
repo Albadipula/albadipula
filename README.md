@@ -22,10 +22,8 @@ Poi aprire:
 ## Personalizzazione
 In cima a `app.js` sono presenti i dati principali:
 - Wi-Fi
-- password
-- codice Keybox
 - orario check-out
-- telefono di Mauro
+- telefono di Davide
 - ricerca mappa
 
 ## Prossima fase
